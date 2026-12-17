@@ -1,0 +1,6 @@
+{
+  "name": "Nemo AI",
+  "description": "Personal finance companion with AI insights, bank statement extraction, budget and savings goal management, and interactive companion Nemo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

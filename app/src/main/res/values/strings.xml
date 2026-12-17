@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Nemo AI</string>
+    <string name="auth_tagline">Your AI Ocean Guide to Effortless Money</string>
+    <string name="auth_subtitle">Track spending, scan bank statements, crush savings goals, and chat with Nemo—your personal finance companion.</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_money">Ledger</string>
+    <string name="nav_nemo">Nemo</string>
+    <string name="nav_plan">Plan</string>
+    <string name="nav_settings">Settings</string>
+</resources>
